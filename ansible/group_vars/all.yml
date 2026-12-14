@@ -1,0 +1,6 @@
+---
+app_image: 'ghcr.io/wnt2buytime/devops-ci-app'
+app_tag: 'd3fbc34807e09c32eeac65cf883fb182e110031c'
+app_container_name: 'devops-ci-app'
+app_host_port: 5000
+app_internal_port: 5000
